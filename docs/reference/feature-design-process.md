@@ -8,7 +8,7 @@ The goal is to design systems that turn inputs into correct, explainable, operab
 
 Use this alongside `/docs/reference/ux-process.md`. UX process governs user-facing flow design. This document governs domain logic, scoring, state, interpretation, and feature behavior behind the interface.
 
-If no PRD or working brief exists yet, use `docs/reference/product-discovery-process.md` first so the desired outcome and first slice are explicit before logic design begins.
+If no PRD or working brief exists yet, use `docs/reference/product-discovery-process.md` first so the full known product horizon, desired outcome, and first slice are explicit before logic design begins.
 
 ---
 
@@ -200,7 +200,7 @@ Before finalizing feature or business-logic design, confirm:
 * timing and decay rules are explicit
 * explainability is built into the model
 * edge cases and degraded states are handled
-* the smallest meaningful first slice is identified
+* the full known product horizon is preserved and a useful, bounded first slice is identified
 
 ---
 

@@ -2,7 +2,7 @@
 
 Use this when a project starts from a live conversation, a pain point, a vague idea, or a loose source pack rather than a clear PRD.
 
-The goal is to turn fuzzy intent into a durable first brief that defines the real outcome, the starting state, the gap between them, and the smallest believable first slice.
+The goal is to turn discussion or source material into a durable brief that preserves the full known product intent, desired outcome, starting state, and gap, then identifies a useful first slice to plan in detail.
 
 Use this alongside:
 
@@ -117,22 +117,40 @@ When no formal PRD exists yet:
 
 The first brief becomes the seed source-of-truth until a fuller PRD replaces or refines it.
 
-## 8. Exit with a narrow first slice
+## 8. Capture the full known product horizon
 
-Before planning implementation, make sure discovery names:
+Before selecting the first slice, preserve the full intent supported by the
+conversation or sources. Capture the major outcomes, actors and journeys,
+capabilities, constraints, and important relationships or dependencies. Keep
+later capabilities visible even when they will not ship in the first arc.
 
-- the primary actor
-- the primary desired outcome
-- the current state
-- the gap map
-- the most important trust or evidence requirements
-- the smallest meaningful first slice
-- explicit non-goals
-- open questions that still need research
+Distinguish established owner direction and source-backed requirements from
+provisional ideas, assumptions, open questions, and genuinely excluded work.
+Link to the authoritative source and surface conflicts rather than resolving
+or inventing requirements silently. The horizon is as detailed as the known
+intent warrants; unknown areas may remain open. Do not require exhaustive
+future designs or delay a useful first arc solely to fill speculative gaps.
 
-If these are not clear, continue discovery before moving into implementation planning.
+## 9. Select a first arc and outline the path
 
-## 9. Hand off into UX and implementation planning
+Choose a meaningful, bounded first slice that advances the desired outcome
+and earns useful feedback. Detail its phases, design decisions, dependencies,
+acceptance and validation in the active arc. A slice should be appropriately
+sized for the outcome; do not discard known product intent to make it smaller.
+
+Pencil in the rest of the known path as provisional outcomes or capabilities,
+including consequential dependencies and explicit open questions. Distinguish
+committed current work, deferred intended work, uncertain ideas, and actual
+non-goals. Do not imply that all future work is approved or implementation-ready.
+Revise the horizon when the owner, source evidence, or implementation changes
+it; keep the task board focused on the executable frontier.
+
+Before implementation planning, ensure the brief names the actor, desired
+outcome, current state, gap, trust needs, supported horizon, first slice,
+non-goals, and material open questions. Continue discovery where a missing
+answer blocks the immediate arc; preserve other unknowns without inventing them.
+
+## 10. Hand off into UX and implementation planning
 
 Once the first brief exists:
 
@@ -140,3 +158,4 @@ Once the first brief exists:
 - use `docs/reference/feature-design-process.md` to shape system logic and rules
 - create an experience model when multiple surfaces or handoffs matter
 - update the active arc and phase so future contributors read the distilled brief first
+- preserve the full known horizon in the brief and outcome-shaped roadmap; link rather than duplicate it

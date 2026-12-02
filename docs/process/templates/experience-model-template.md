@@ -10,7 +10,7 @@ Create one when any of these are true:
 - the same underlying data will appear across multiple screens
 - previous phases already showed UX drift, feature-first accretion, or workflow confusion
 
-Keep this document focused on user outcomes and surface contracts, not implementation detail.
+Keep this document focused on user outcomes and surface contracts, not implementation detail. Link to the product horizon and identify the current arc's slice. Preserve known later journeys and their relationships at an outcome level, marked provisional or deferred as appropriate; develop detailed paths and surface contracts for the current arc. Do not invent unprovided interactions or treat future work as committed.
 
 ## Scope
 

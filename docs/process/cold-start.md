@@ -2,6 +2,8 @@
 
 Use this document only when entering the repo with little or no context.
 
+For an existing project adopting this starter, use [Brownfield Grafting](brownfield-grafting.md) first.
+
 ## Default Read Order
 
 1. `README.md`

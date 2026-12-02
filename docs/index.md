@@ -13,6 +13,7 @@ Key docs:
 - System: [System Orientation](system/system.md), [Schema](system/schema.md), [Source Authority](system/source-authority.md), [Decisions](system/decisions/README.md)
 - System ops: [External Resources And Infrastructure](system/external-resources-and-infrastructure.md)
 - Process: [Change Map](process/change-map.md), [Arc Index](process/arcs/README.md), [Phase And Arc Lifecycle](process/phase-and-arc-lifecycle.md), [First Real Use](process/first-real-use.md), [Templates](process/templates/README.md), [Parallel Work Coordination](process/parallel-work-coordination.md)
+- Adoption: [Brownfield Grafting](process/brownfield-grafting.md) for existing projects
 - Cold start: [Cold-Start Playbook](process/cold-start.md)
 - Tutorial: [Tutorial Track](tutorial/README.md)
 - Current arc: [00 Project Foundation](process/arcs/00-project-foundation/arc.md)
@@ -41,7 +42,7 @@ Immediate next steps:
 
 1. Add the real PRD or create `docs/reference/prd-v0/10-discovery-brief.md` with the Product Discovery Process.
 2. Update [docs/system/source-authority.md](system/source-authority.md) to identify primary, secondary, and archive-only sources.
-3. Distill the active implementation slice before planning code changes if the source pack or discovery output is dense.
+3. Capture the full source-supported product horizon and distinguish provisional and deferred intent; distill the active implementation slice before planning code changes if the source pack is dense.
 4. Replace the starter arc and phase stubs with project-specific planning once the product direction is known.
 5. Decide whether to keep, archive, or remove the tutorial track for the live project repo.
 6. Tighten lifecycle, release, and infrastructure docs once the real runtime topology exists.

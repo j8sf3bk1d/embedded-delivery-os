@@ -61,10 +61,25 @@ Use this to pressure-test the idea:
 - cross-domain patterns worth testing
 - negative patterns to avoid
 
+## Full known product horizon
+
+- Source-backed intended outcomes, actors, journeys, capabilities, and major
+  constraints, including those beyond the first slice:
+- Important relationships or dependencies across capabilities:
+- Source links and owner decisions; unresolved source conflicts:
+- Provisional ideas, assumptions, and open questions:
+- Deferred intended work versus true non-goals:
+
+Capture the full supported intent at the detail known, even when only part will
+be built first. Do not invent requirements or treat provisional work as an
+approved commitment. Link to source and later roadmap detail instead of copying
+it repeatedly.
+
 ## First slice recommendation
 
-- smallest meaningful implementation slice
-- why this slice earns trust early
+- useful, bounded first slice and its relationship to the wider horizon
+- why this slice is the right starting point and earns useful feedback
+- capabilities deferred to the provisional path and open decisions that affect sequencing
 
 ## Explicit non-goals
 

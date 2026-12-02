@@ -33,6 +33,21 @@ If required, link the planned experience-model doc path.
 | Phase | Purpose | Status |
 |---|---|---|
 
+## Product horizon and path beyond this arc
+
+Link to the discovery brief or product source that captures the full known
+intent. Map all source-supported major outcomes or capabilities beyond the
+current arc, their important relationships or likely sequence, and open
+questions at the level currently understood. The horizon is not limited to
+what can be built in the first arc; do not invent unsupported requirements.
+
+Mark the current arc's committed outcomes separately from deferred intended
+work, provisional options, and true non-goals. Pencil in later arcs or stages
+where useful without treating them as approved or implementation-ready. Revise
+the horizon as owner direction and evidence change; keep task-board detail on
+the executable frontier. Develop the current arc's phases, dependencies,
+design, acceptance, and validation at the depth needed to act.
+
 ## Planned review hooks
 
 List the review checkpoints the arc is expected to trigger. Do not wait until the end of the arc to invent them.

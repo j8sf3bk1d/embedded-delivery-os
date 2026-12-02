@@ -2,6 +2,8 @@
 
 Use this document when you are turning the scaffold into a real project.
 
+For an existing project, follow [Brownfield Grafting](brownfield-grafting.md) instead of applying the new-project checklist directly.
+
 ## Purpose
 
 This repo has two valid modes:

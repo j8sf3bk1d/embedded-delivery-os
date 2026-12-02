@@ -43,6 +43,7 @@ Not applicable until the real project exists.
 - `docs/system/source-authority.md` names the real source-of-truth files
 - the active slice has a short derived distillation if the corpus is dense
 - a first discovery brief exists when no formal PRD was provided
+- the source-supported product horizon is captured beyond the first implementation slice, with uncertainty and deferrals labeled
 - `docs/index.md` points to the right planning and source docs
 
 ### Validation plan

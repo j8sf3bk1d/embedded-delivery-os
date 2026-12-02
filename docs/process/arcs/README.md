@@ -17,6 +17,15 @@
 4. Build, validate, and iterate
    Use arc and phase docs to drive implementation with matching QA and review updates.
 
+## Product horizon and active arc
+
+Preserve the full source-supported product intent in the brief and an
+outcome-shaped roadmap, including known work beyond the first slice. Separate
+committed work, deferred intent, provisional ideas, open questions, and true
+non-goals. Develop the first arc in actionable detail; pencil in later arcs at
+the level understood and revise them as evidence changes. Do not invent
+requirements or imply the full horizon is committed.
+
 ## Layout Rule
 
 Store each arc in its own folder:

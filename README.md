@@ -79,6 +79,10 @@ If no PRD exists yet, use [docs/reference/product-discovery-process.md](docs/ref
 For a dedicated zero-context startup flow, use [docs/process/cold-start.md](docs/process/cold-start.md).
 For the shortest path from scaffold to real project, use [docs/process/first-real-use.md](docs/process/first-real-use.md).
 
+## Adopting in an existing project
+
+For a legacy or established repository, use the [brownfield grafting guide](docs/process/brownfield-grafting.md). It includes a copy-paste prompt for discovering the existing system and adding the process without overwriting its established work.
+
 ## When You Duplicate This Repo
 
 For a direct adoption checklist and starter prompt, use [docs/process/first-real-use.md](docs/process/first-real-use.md).
