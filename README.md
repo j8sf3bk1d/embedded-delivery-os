@@ -2,7 +2,7 @@
 
 Most software process fails because it lives outside the work. This repository is a repo-native workflow operating system for delivery and knowledge work: a way to embed orientation, source authority, planning, review, validation, and release hygiene directly into the project itself.
 
-The goal is not to add more process theater. The goal is to turn recurring project mess into durable workflow that survives handoffs, context loss, changing contributors, and agent-driven execution.
+The goal is to turn recurring project mess into durable workflow that survives handoffs, context loss, changing contributors, and agent-driven execution.
 
 ## What This Is
 
@@ -18,10 +18,9 @@ starts with a small record of its work and adds coordination detail as needed.
 
 ## Real-world use
 
-The owner reports using this coordination approach across approximately 30
-projects, including applications, marketing and content, and course archiving
-and workflow conversion. The artifacts and checks vary with the work. This is
-practical experience, not a measured census or a claim of universal results.
+I've used this on a couple dozen projects, including applications, marketing
+and content, and course archiving and workflow conversion. The artifacts and
+checks vary with the work.
 
 ## The New Opportunity
 
